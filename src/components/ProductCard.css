@@ -1,0 +1,156 @@
+
+.product-card {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: #111a2b;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px;
+  transition: all 0.35s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(56,189,248,0.4);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.3);
+}
+
+/* DISCOUNT */
+
+.discount-badge {
+  position: absolute;
+  z-index: 2;
+  top: 15px;
+  left: 15px;
+  padding: 6px 11px;
+  background: #153c70;
+  color: #65c8ff;
+  border: 1px solid rgba(56,189,248,0.2);
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+/* IMAGE */
+
+.image-container {
+  width: 100%;
+  height: 220px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #18253a, #101827);
+  overflow: hidden;
+}
+
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image {
+  transform: scale(1.08);
+}
+
+/* CONTENT */
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+
+.product-name {
+  min-height: 48px;
+  color: #f1f5f9;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* RATING */
+
+.rating {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 13px 0;
+}
+
+.stars {
+  color: #fbbf24;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.rating-value {
+  color: #aab8ca;
+  font-size: 0.78rem;
+}
+
+.bestseller-tag {
+  padding: 4px 7px;
+  border-radius: 5px;
+  background: rgba(57,135,255,0.12);
+  color: #60a5fa;
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+/* PRICE */
+
+.price-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+  margin-bottom: 17px;
+}
+
+.price {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.original-price {
+  color: #8491a5;
+  font-size: 0.82rem;
+  text-decoration: line-through;
+}
+
+/* BUTTON */
+
+.add-btn {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid rgba(57,135,255,0.3);
+  border-radius: 9px;
+  background: rgba(57,135,255,0.12);
+  color: #70b7ff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+  background: #3987ff;
+  color: white;
+  border-color: #3987ff;
+}
+
+@media (max-width: 480px) {
+  .image-container {
+    height: 240px;
+  }
+}
