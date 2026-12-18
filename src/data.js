@@ -1,4 +1,4 @@
-let arr = [
+const arr = [
   {
     id: 1,
     name: "Apple iMac 27, 1TB HDD, Retina 5K",
@@ -9,6 +9,7 @@ let arr = [
     image:
       "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Desktops/Images/311754_0_p4etiv.png",
     isBestSeller: true,
+    brand: "Apple",
   },
   {
     id: 2,
@@ -19,6 +20,7 @@ let arr = [
     image:
       "https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/317417_0_7ISiBcc4Y.png?updatedAt=1757529273198",
     isBestSeller: true,
+    brand: "Apple",
   },
   {
     id: 3,
@@ -28,6 +30,7 @@ let arr = [
     discount: "35% OFF",
     image:
       "https://media.tatacroma.com/Croma%20Assets/Computers%20Peripherals/Tablets%20and%20iPads/Images/264226_fefcjf.png",
+    brand: "Apple",
   },
   {
     id: 4,
@@ -37,6 +40,7 @@ let arr = [
     discount: "10% OFF",
     image:
       "https://media.tatacroma.com/Croma%20Assets/Gaming/Gaming%20Consoles/Images/305985_ilpfe3.png",
+    brand: "Sony",
   },
   {
     id: 5,
@@ -48,6 +52,7 @@ let arr = [
     image:
       "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTLw227EXbHx0ngkTJ6uNdzjZmmNf33JFBy8PINGGkA4gek3vuGlemddyRtdEe75iCy6-nDTPSqgJoLmQR7ZzCiu7OSK6rNnjZ-u2mTscF9ax7ddzfVJpsl",
     isBestSeller: true,
+    brand: "Apple",
   },
   {
     id: 6,
@@ -59,6 +64,7 @@ let arr = [
     image:
       "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRcfKR9hsbe4jsgK0F-KzThMjRcDihYbOQhmAnC5zP9Rc74QdldxPGgq_FpXs7o1hgAJh-yqHU8zR4nWmcEyj9z2OcpQiRwejG_rQ66O5Cd825HK8CRZrn0VA",
     isBestSeller: true,
+    brand: "Apple",
   },
   {
     id: 7,
@@ -68,6 +74,7 @@ let arr = [
     rating: 4.7,
     image:
       "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRjbD-ko76dyGG7R7XTxmtngvMrNRetNeydLWlFnayYumiBALdBRdatGcbFMePqsfebxIlJiBGxJAPxGJxSi-bmWXwFWgB2",
+    brand: "Apple",
   },
   {
     id: 8,
@@ -79,6 +86,7 @@ let arr = [
     image:
       "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSM8tabCdYymWbf5-UuasxXPmq0sWNVuMjf2BVdVBgnp_Rhc79Nmicde4QybmDtR2rhtK6ran5nBM_k_T4HVtcal_s-s9yCESy9Gp9A8EHVYw8Ac3dyksdd3ek",
     isBestSeller: true,
+    brand: "Samsung",
   },
   {
     id: 9,
@@ -88,6 +96,7 @@ let arr = [
     rating: 4.8,
     image:
       "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSw5WBjPy_cY8X66QW_gfEXAT3Yl2Xroh8lFI-Fc0bSP2oksTVPCQWthECGaKNwGH8m5UNxuQUdFH4gJhZY1wAoGiEKhuHz5qiWSlYMs44PpiIoKnXc0C-dVw",
+    brand: "Apple",
   },
   {
     id: 10,
@@ -98,9 +107,9 @@ let arr = [
     rating: 4.7,
     image:
       "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQeCYYxqC6rVzk3I8Yb5uJegwBUdH1xHrY0VVsKmD_U_RLPHi_Jno2q0P4nZipBlZwg0BsH-PE5A8RnnBJTlXsyibHT7Ge_aEB1hR0h5XBaCbqQdgUCRN26",
+    brand: "Asus",
   },
-
-   {
+  {
     id: 11,
     name: "Samsung Galaxy Z Fold7, 512GB",
     price: 174999,
@@ -109,6 +118,7 @@ let arr = [
     rating: 4.9,
     image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600",
     isBestSeller: true,
+    brand: "Samsung",
   },
   {
     id: 12,
@@ -118,6 +128,7 @@ let arr = [
     discount: "9% OFF",
     rating: 4.8,
     image: "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600",
+    brand: "Samsung",
   },
   {
     id: 13,
@@ -127,6 +138,7 @@ let arr = [
     discount: "11% OFF",
     rating: 4.7,
     image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600",
+    brand: "Dell",
   },
   {
     id: 14,
@@ -136,6 +148,7 @@ let arr = [
     discount: "10% OFF",
     rating: 4.8,
     image: "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600",
+    brand: "HP",
   },
   {
     id: 15,
@@ -146,6 +159,7 @@ let arr = [
     rating: 4.8,
     image: "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600",
     isBestSeller: true,
+    brand: "Lenovo",
   },
   {
     id: 16,
@@ -156,6 +170,7 @@ let arr = [
     rating: 4.9,
     image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
     isBestSeller: true,
+    brand: "Sony",
   },
   {
     id: 17,
@@ -165,6 +180,7 @@ let arr = [
     discount: "16% OFF",
     rating: 4.7,
     image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600",
+    brand: "JBL",
   },
   {
     id: 18,
@@ -175,6 +191,7 @@ let arr = [
     rating: 4.9,
     image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600",
     isBestSeller: true,
+    brand: "Canon",
   },
   {
     id: 19,
@@ -184,6 +201,7 @@ let arr = [
     discount: "8% OFF",
     rating: 4.9,
     image: "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?w=600",
+    brand: "Sony",
   },
   {
     id: 20,
@@ -193,6 +211,7 @@ let arr = [
     discount: "8% OFF",
     rating: 4.8,
     image: "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=600",
+    brand: "Nintendo",
   },
   {
     id: 21,
@@ -202,6 +221,7 @@ let arr = [
     discount: "11% OFF",
     rating: 4.8,
     image: "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?w=600",
+    brand: "Microsoft",
   },
   {
     id: 22,
@@ -211,6 +231,7 @@ let arr = [
     discount: "16% OFF",
     rating: 4.7,
     image: "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600",
+    brand: "Samsung",
   },
   {
     id: 23,
@@ -220,6 +241,7 @@ let arr = [
     discount: "14% OFF",
     rating: 4.9,
     image: "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=600",
+    brand: "LG",
   },
   {
     id: 24,
@@ -229,6 +251,7 @@ let arr = [
     discount: "11% OFF",
     rating: 4.8,
     image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+    brand: "Garmin",
   },
   {
     id: 25,
@@ -239,6 +262,7 @@ let arr = [
     rating: 4.8,
     image: "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600",
     isBestSeller: true,
+    brand: "GoPro",
   },
   {
     id: 26,
@@ -248,6 +272,7 @@ let arr = [
     discount: "11% OFF",
     rating: 4.9,
     image: "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=600",
+    brand: "DJI",
   },
   {
     id: 27,
@@ -257,6 +282,7 @@ let arr = [
     discount: "18% OFF",
     rating: 4.8,
     image: "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600",
+    brand: "Logitech",
   },
   {
     id: 28,
@@ -266,6 +292,7 @@ let arr = [
     discount: "20% OFF",
     rating: 4.7,
     image: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600",
+    brand: "Keychron",
   },
   {
     id: 29,
@@ -275,6 +302,7 @@ let arr = [
     discount: "13% OFF",
     rating: 4.8,
     image: "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=600",
+    brand: "Samsung",
   },
   {
     id: 30,
@@ -284,16 +312,8 @@ let arr = [
     discount: "14% OFF",
     rating: 4.7,
     image: "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600",
+    brand: "Anker",
   },
-
 ];
 
 export default arr;
-
-
-
-
-
-
-
- 
